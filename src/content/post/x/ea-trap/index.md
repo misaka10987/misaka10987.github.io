@@ -2,10 +2,10 @@
 title = "有效利他主义陷阱"
 published = 2026-12-23
 description = ""
-image = ""
+image = "./cover.jpg"
 tags = []
 category = ""
-draft = true
+draft = false
 lang = ""
 +++
 
